@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SreyashChat - Chat Room</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="chat-container">
+
+        <!-- Header -->
+        <div class="chat-header">
+
+            <div class="user-info">
+                <div class="profile-icon">❤️</div>
+
+                <div>
+                    <h2>SreyashChat</h2>
+                    <p id="userStatus">Private Chat</p>
+                </div>
+            </div>
+
+            <button id="logoutBtn" class="logout-btn">
+                Logout
+            </button>
+
+        </div>
+
+        <!-- Messages -->
+        <div class="messages-area" id="messagesArea">
+
+            <div class="welcome-message">
+                <h3>Welcome to SreyashChat 💬</h3>
+                <p>Start your conversation here ❤️</p>
+            </div>
+
+            <!-- Messages will appear here -->
+
+        </div>
+
+        <!-- Message Input -->
+        <form id="messageForm" class="message-form">
+
+            <input
+                type="text"
+                id="messageInput"
+                placeholder="Type a message..."
+                autocomplete="off"
+                required
+            >
+
+            <button type="submit" id="sendBtn">
+                ➤
+            </button>
+
+        </form>
+
+    </div>
+
+    <script type="module" src="firebase.js"></script>
+    <script type="module" src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SreyashChat - Profile</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="profile-container">
+
+        <!-- Header -->
+        <div class="profile-header">
+            <h2>My Profile ❤️</h2>
+            <a href="chat.html">Back to Chat</a>
+        </div>
+
+        <!-- Profile Card -->
+        <div class="profile-card">
+
+            <div class="profile-picture">
+                👤
+            </div>
+
+            <h2 id="profileName">My Name</h2>
+
+            <p id="profileEmail">
+                example@gmail.com
+            </p>
+
+            <div class="profile-details">
+
+                <div class="detail-box">
+                    <span>👤</span>
+                    <div>
+                        <small>Name</small>
+                        <p id="displayName">My Name</p>
+                    </div>
+                </div>
+
+                <div class="detail-box">
+                    <span>📧</span>
+                    <div>
+                        <small>Email</small>
+                        <p id="displayEmail">example@gmail.com</p>
+                    </div>
+                </div>
+
+                <div class="detail-box">
+                    <span>💬</span>
+                    <div>
+                        <small>Status</small>
+                        <p>Friends Forever ❤️</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <button id="profileLogoutBtn">
+                Logout
+            </button>
+
+        </div>
+
+    </div>
+
+    <script type="module" src="firebase.js"></script>
+    <script type="module" src="script.js"></script>
+
+</body>
+</html>
